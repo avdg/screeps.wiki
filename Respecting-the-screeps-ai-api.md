@@ -23,3 +23,7 @@ Each Memory.spawn member field should be set to:
 - Uses Memory.stats to add new data
 - Has a pre hook to move Memory.stats to Memory.statsHistory
   - So any other code executed after pre can store data (post hooks and stages behind pre can store data to it)
+
+# Creep memory
+- `role` contains the role of the creep
+- Death checker reserves `copyOnDead`. If set this determines if the creep will spawn or not.
